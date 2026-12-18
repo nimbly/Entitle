@@ -1,0 +1,6 @@
+vendor/
+build/
+.vscode/
+.phpunit.cache/
+composer.lock
+test.php
