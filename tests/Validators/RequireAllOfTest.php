@@ -41,4 +41,18 @@ class RequireAllOfTest extends TestCase
 		$valid = $validator->validate("foo:read,write", "bar:read", "baz:read");
 		$this->assertFalse($valid);
 	}
+
+	public function test_resource_based_empty_entitlement_is_invalid(): void
+	{
+		$validator = new RequireAllOf("foo:read", "bar:read,write");
+		$valid = $validator->validate();
+		$this->assertFalse($valid);
+	}
+
+	public function test_resource_based_malformed_entitlement_is_invalid(): void
+	{
+		$validator = new RequireAllOf("foo:read", "bar:read,write");
+		$valid = $validator->validate("bar:read:write");
+		$this->assertFalse($valid);
+	}
 }
