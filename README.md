@@ -2,7 +2,7 @@
 
 [![Latest Stable Version](https://img.shields.io/packagist/v/nimbly/entitle.svg?style=flat-square)](https://packagist.org/packages/nimbly/entitle)
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/nimbly/entitle/coverage.yml?style=flat-square)](https://github.com/nimbly/Entitle/actions/workflows/coverage.yml)
-[![Codecov branch](https://img.shields.io/codecov/c/github/nimbly/entitle/master?style=flat-square)](https://app.codecov.io/github/nimbly/Entitle)
+[![Codecov branch](https://img.shields.io/codecov/c/github/nimbly/entitle/main?style=flat-square)](https://app.codecov.io/github/nimbly/Entitle)
 [![License](https://img.shields.io/github/license/nimbly/entitle.svg?style=flat-square)](https://packagist.org/packages/nimbly/entitle)
 
 
